@@ -216,9 +216,9 @@ Public Member Functions</h2></td></tr>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>clearHaloCells</b> ()</td></tr>
 <tr class="memdesc:aad63a7e815f5cdd6bb711fdc9096a112"><td class="mdescLeft">&#160;</td><td class="mdescRight">Deletes all particles in the halo cells of the managed cell block. <br /></td></tr>
 <tr class="separator:aad63a7e815f5cdd6bb711fdc9096a112"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a6f62229b693084abae7793c215687391"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="classautopas_1_1ParticleCell.html">ParticleCell</a> * &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classautopas_1_1internal_1_1CellBlock3D.html#a6f62229b693084abae7793c215687391">getNearbyHaloCells</a> (const std::array&lt; double, 3 &gt; &amp;position, double allowedDistance) const</td></tr>
-<tr class="memdesc:a6f62229b693084abae7793c215687391"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the halo cells around a given point.  <br /></td></tr>
-<tr class="separator:a6f62229b693084abae7793c215687391"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6b6dc773973784200729828940785d40"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classautopas_1_1internal_1_1CellBlock3D.html#a6b6dc773973784200729828940785d40">updateHaloParticle</a> (const typename <a class="el" href="classautopas_1_1ParticleCell.html#af02347c5927b01556f16d950de9f5a53">ParticleCell::ParticleType</a> &amp;haloParticle, double allowedDistance)</td></tr>
+<tr class="memdesc:a6b6dc773973784200729828940785d40"><td class="mdescLeft">&#160;</td><td class="mdescRight">Searches for a halo particle matching haloParticle (by ID and within allowedDistance) in nearby halo cells and overwrites it if found.  <br /></td></tr>
+<tr class="separator:a6b6dc773973784200729828940785d40"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a17c712c43ed3e8ad085354e387dfdc5d"><td class="memItemLeft" align="right" valign="top">const std::array&lt; double, 3 &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classautopas_1_1internal_1_1CellBlock3D.html#a17c712c43ed3e8ad085354e387dfdc5d">getHaloBoxMin</a> () const</td></tr>
 <tr class="memdesc:a17c712c43ed3e8ad085354e387dfdc5d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the lower corner of the halo region.  <br /></td></tr>
 <tr class="separator:a17c712c43ed3e8ad085354e387dfdc5d"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -890,55 +890,6 @@ template&lt;class <a class="el" href="classautopas_1_1ParticleCell.html">Particl
 
 </div>
 </div>
-<a id="a6f62229b693084abae7793c215687391" name="a6f62229b693084abae7793c215687391"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6f62229b693084abae7793c215687391">&#9670;&#160;</a></span>getNearbyHaloCells()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<div class="memtemplate">
-template&lt;class <a class="el" href="classautopas_1_1ParticleCell.html">ParticleCell</a> &gt; </div>
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">std::vector&lt; <a class="el" href="classautopas_1_1ParticleCell.html">ParticleCell</a> * &gt; <a class="el" href="classautopas_1_1internal_1_1CellBlock3D.html">autopas::internal::CellBlock3D</a>&lt; <a class="el" href="classautopas_1_1ParticleCell.html">ParticleCell</a> &gt;::getNearbyHaloCells </td>
-          <td>(</td>
-          <td class="paramtype">const std::array&lt; double, 3 &gt; &amp;&#160;</td>
-          <td class="paramname"><em>position</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">double&#160;</td>
-          <td class="paramname"><em>allowedDistance</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td> const</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Get the halo cells around a given point. </p>
-<p>Returns a list of halo cells that are at least partially within allowedDistance of the given position. If position is inside a halo cell that cell is also returned. </p><dl class="section note"><dt>Note</dt><dd>The 1 norm is used, i.e. the distance is computed for each dimension separately, aka. Manhattan distance)</dd></dl>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">position</td><td>Cells close to this position are to be returned. </td></tr>
-    <tr><td class="paramname">allowedDistance</td><td>The maximal distance to the position. </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section return"><dt>Returns</dt><dd>A vector of references to nearby halo cells. </dd></dl>
-
-</div>
-</div>
 <a id="a787748e4cfb71d9c5c34b0abcd81a655" name="a787748e4cfb71d9c5c34b0abcd81a655"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a787748e4cfb71d9c5c34b0abcd81a655">&#9670;&#160;</a></span>getNumCells()</h2>
 
@@ -1082,6 +1033,47 @@ template&lt;class <a class="el" href="classautopas_1_1ParticleCell.html">Particl
   </table>
   </dd>
 </dl>
+
+</div>
+</div>
+<a id="a6b6dc773973784200729828940785d40" name="a6b6dc773973784200729828940785d40"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6b6dc773973784200729828940785d40">&#9670;&#160;</a></span>updateHaloParticle()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class <a class="el" href="classautopas_1_1ParticleCell.html">ParticleCell</a> &gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="classautopas_1_1internal_1_1CellBlock3D.html">autopas::internal::CellBlock3D</a>&lt; ParticleCell_T &gt;::updateHaloParticle </td>
+          <td>(</td>
+          <td class="paramtype">const typename <a class="el" href="classautopas_1_1ParticleCell.html#af02347c5927b01556f16d950de9f5a53">ParticleCell::ParticleType</a> &amp;&#160;</td>
+          <td class="paramname"><em>haloParticle</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double&#160;</td>
+          <td class="paramname"><em>allowedDistance</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Searches for a halo particle matching haloParticle (by ID and within allowedDistance) in nearby halo cells and overwrites it if found. </p>
+<dl class="section note"><dt>Note</dt><dd>The 1-norm (per-dimension Manhattan bounds) is used to determine nearby cells.</dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">haloParticle</td><td>The updated halo particle to search for and write. </td></tr>
+    <tr><td class="paramname">allowedDistance</td><td>The maximal distance the previous particle is allowed to be away from haloParticle. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>True iff a matching halo particle was found and updated. </dd></dl>
 
 </div>
 </div>
