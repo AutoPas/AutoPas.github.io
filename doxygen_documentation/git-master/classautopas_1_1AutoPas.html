@@ -733,7 +733,7 @@ template&lt;class Collection &gt; </div>
 <p>Adds all halo particles from the collection to the container. </p>
 <dl class="section note"><dt>Note</dt><dd>This function uses <a class="el" href="classautopas_1_1AutoPas.html#a28bc1349780814553f58b6e2a6acc492" title="Reserve memory for a given number of particles in the container and logic layers.">reserve()</a>. </dd>
 <dd>
-This function uses <a class="el" href="classautopas_1_1AutoPas.html#a8be79171069fad75a9ffa9934346913d" title="Adds a particle to the container that lies in the halo region of the container.">addHaloParticle()</a>. </dd></dl>
+This function delegates directly to <a class="el" href="classautopas_1_1LogicHandler.html#ab58645f17f8764980f1a7e6747d7cb21" title="Adds a particle to the container that lies in the halo region of the container.">LogicHandler::addHaloParticle()</a> with batched counter updates and unlocked thread-private buffer insertion, performing the same position checks as <a class="el" href="classautopas_1_1AutoPas.html#a8be79171069fad75a9ffa9934346913d" title="Adds a particle to the container that lies in the halo region of the container.">addHaloParticle()</a>. </dd></dl>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
     <tr><td class="paramname">Collection</td><td>Collection type that contains the particles (e.g. std::vector). Needs to support <code>.size()</code>. </td></tr>
@@ -782,7 +782,7 @@ template&lt;class Collection , class F &gt; </div>
 <p>Adds all halo particles for which predicate(particle) == true to the container. </p>
 <dl class="section note"><dt>Note</dt><dd>This function uses <a class="el" href="classautopas_1_1AutoPas.html#a28bc1349780814553f58b6e2a6acc492" title="Reserve memory for a given number of particles in the container and logic layers.">reserve()</a>. </dd>
 <dd>
-This function uses <a class="el" href="classautopas_1_1AutoPas.html#a8be79171069fad75a9ffa9934346913d" title="Adds a particle to the container that lies in the halo region of the container.">addHaloParticle()</a>. </dd></dl>
+This function delegates directly to <a class="el" href="classautopas_1_1LogicHandler.html#ab58645f17f8764980f1a7e6747d7cb21" title="Adds a particle to the container that lies in the halo region of the container.">LogicHandler::addHaloParticle()</a> with batched counter updates and unlocked thread-private buffer insertion, performing the same position checks as <a class="el" href="classautopas_1_1AutoPas.html#a8be79171069fad75a9ffa9934346913d" title="Adds a particle to the container that lies in the halo region of the container.">addHaloParticle()</a>. </dd></dl>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
     <tr><td class="paramname">Collection</td><td>Collection type that contains the particles (e.g. std::vector). Needs to support <code>.size()</code>. </td></tr>
@@ -854,7 +854,7 @@ template&lt;class Collection &gt; </div>
 <p>Adds all particles from the collection to the container. </p>
 <dl class="section note"><dt>Note</dt><dd>This function uses <a class="el" href="classautopas_1_1AutoPas.html#a28bc1349780814553f58b6e2a6acc492" title="Reserve memory for a given number of particles in the container and logic layers.">reserve()</a>. </dd>
 <dd>
-This function uses <a class="el" href="classautopas_1_1AutoPas.html#ad831c475c1f3212000955e826fc07a38" title="Adds a particle to the container.">addParticle()</a>. </dd></dl>
+This function delegates directly to <a class="el" href="classautopas_1_1LogicHandler.html#aea201d5cc3ee1c658bf362226f1b7547" title="Adds a particle to the container.">LogicHandler::addParticle()</a> with batched counter updates and unlocked thread-private buffer insertion, performing the same position checks as <a class="el" href="classautopas_1_1AutoPas.html#ad831c475c1f3212000955e826fc07a38" title="Adds a particle to the container.">addParticle()</a>. </dd></dl>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
     <tr><td class="paramname">Collection</td><td>Collection type that contains the particles (e.g. std::vector). Needs to support <code>.size()</code>. </td></tr>
@@ -903,7 +903,7 @@ template&lt;class Collection , class F &gt; </div>
 <p>Adds all particles for which predicate(particle) == true to the container. </p>
 <dl class="section note"><dt>Note</dt><dd>This function uses <a class="el" href="classautopas_1_1AutoPas.html#a28bc1349780814553f58b6e2a6acc492" title="Reserve memory for a given number of particles in the container and logic layers.">reserve()</a>. </dd>
 <dd>
-This function uses <a class="el" href="classautopas_1_1AutoPas.html#ad831c475c1f3212000955e826fc07a38" title="Adds a particle to the container.">addParticle()</a>. </dd></dl>
+This function delegates directly to <a class="el" href="classautopas_1_1LogicHandler.html#aea201d5cc3ee1c658bf362226f1b7547" title="Adds a particle to the container.">LogicHandler::addParticle()</a> with batched counter updates and unlocked thread-private buffer insertion, performing the same position checks as <a class="el" href="classautopas_1_1AutoPas.html#ad831c475c1f3212000955e826fc07a38" title="Adds a particle to the container.">addParticle()</a>. </dd></dl>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
     <tr><td class="paramname">Collection</td><td>Collection type that contains the particles (e.g. std::vector). Needs to support <code>.size()</code>. </td></tr>

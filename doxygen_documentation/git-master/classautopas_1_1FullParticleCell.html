@@ -179,6 +179,10 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a66f131e3696e3e4855ad715aad6cef65"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classautopas_1_1FullParticleCell.html#a66f131e3696e3e4855ad715aad6cef65">addParticle</a> (const Particle_T &amp;p) override</td></tr>
 <tr class="memdesc:a66f131e3696e3e4855ad715aad6cef65"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a Particle to the cell.  <br /></td></tr>
 <tr class="separator:a66f131e3696e3e4855ad715aad6cef65"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a804c6b8c211c12e520b94975c7058ad7"><td class="memTemplParams" colspan="2">template&lt;bool lock&gt; </td></tr>
+<tr class="memitem:a804c6b8c211c12e520b94975c7058ad7"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classautopas_1_1FullParticleCell.html#a804c6b8c211c12e520b94975c7058ad7">addParticle</a> (const Particle_T &amp;p)</td></tr>
+<tr class="memdesc:a804c6b8c211c12e520b94975c7058ad7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a particle to the cell, optionally without acquiring the cell lock.  <br /></td></tr>
+<tr class="separator:a804c6b8c211c12e520b94975c7058ad7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae987912bd213d3f4b06a5f942ced4470"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classCellIterator.html">CellIterator</a>&lt; <a class="el" href="classautopas_1_1FullParticleCell.html#a0406e37cb3e9d99fe3fa9d18116ea3f3">StorageType</a>, true &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classautopas_1_1FullParticleCell.html#ae987912bd213d3f4b06a5f942ced4470">begin</a> ()</td></tr>
 <tr class="memdesc:ae987912bd213d3f4b06a5f942ced4470"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get an iterator to the start of a <a class="el" href="classautopas_1_1ParticleCell.html" title="Class for Cells of Particles.">ParticleCell</a>.  <br /></td></tr>
 <tr class="separator:ae987912bd213d3f4b06a5f942ced4470"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -394,8 +398,54 @@ template&lt;class Particle_T &gt; </div>
 </div>
 </div>
 <h2 class="groupheader">Member Function Documentation</h2>
+<a id="a804c6b8c211c12e520b94975c7058ad7" name="a804c6b8c211c12e520b94975c7058ad7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a804c6b8c211c12e520b94975c7058ad7">&#9670;&#160;</a></span>addParticle() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class Particle_T &gt; </div>
+<div class="memtemplate">
+template&lt;bool lock&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="classautopas_1_1FullParticleCell.html">autopas::FullParticleCell</a>&lt; Particle_T &gt;::addParticle </td>
+          <td>(</td>
+          <td class="paramtype">const Particle_T &amp;&#160;</td>
+          <td class="paramname"><em>p</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Adds a particle to the cell, optionally without acquiring the cell lock. </p>
+<p>Performs the same OwnershipState sanity checks as <a class="el" href="classautopas_1_1FullParticleCell.html#a66f131e3696e3e4855ad715aad6cef65" title="Adds a Particle to the cell.">addParticle()</a>. </p><dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">lock</td><td>If true, acquires _cellLock before inserting. Set to false only when exclusive access to this cell is guaranteed by the caller (e.g., thread-private buffers in a flat OpenMP parallel region). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">p</td><td>The particle to be added. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>Implements <a class="el" href="classautopas_1_1ParticleCell.html#aa68a327fba022da069e42f460b063e68">autopas::ParticleCell&lt; Particle_T &gt;</a>.</p>
+
+</div>
+</div>
 <a id="a66f131e3696e3e4855ad715aad6cef65" name="a66f131e3696e3e4855ad715aad6cef65"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a66f131e3696e3e4855ad715aad6cef65">&#9670;&#160;</a></span>addParticle()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a66f131e3696e3e4855ad715aad6cef65">&#9670;&#160;</a></span>addParticle() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
