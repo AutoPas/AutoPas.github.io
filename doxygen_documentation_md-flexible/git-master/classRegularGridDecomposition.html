@@ -164,7 +164,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:ab4b279161c670fca089463c4b96955cb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the number of domains in each dimension.  <br /></td></tr>
 <tr class="separator:ab4b279161c670fca089463c4b96955cb"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5b2af0ed91f75cd0893c761cb3245638"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classRegularGridDecomposition.html#a5b2af0ed91f75cd0893c761cb3245638">getNumberOfSubdomains</a> () const</td></tr>
-<tr class="memdesc:a5b2af0ed91f75cd0893c761cb3245638"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the numnber of subdomains (=ranks) in the decomposition.  <br /></td></tr>
+<tr class="memdesc:a5b2af0ed91f75cd0893c761cb3245638"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the number of subdomains (=ranks) in the decomposition.  <br /></td></tr>
 <tr class="separator:a5b2af0ed91f75cd0893c761cb3245638"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4a45086f0205b295eead78073337229e"><td class="memItemLeft" align="right" valign="top">const std::array&lt; int, 3 &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classRegularGridDecomposition.html#a4a45086f0205b295eead78073337229e">getDomainId</a> () const</td></tr>
 <tr class="memdesc:a4a45086f0205b295eead78073337229e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the current processes domain id.  <br /></td></tr>
@@ -173,7 +173,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a5365f723981b2f8c7f01ff13d14cf012"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks if the provided coordinates are located in the local domain.  <br /></td></tr>
 <tr class="separator:a5365f723981b2f8c7f01ff13d14cf012"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9b6d7afe1cf9bbb2f620f5d8959022f8"><td class="memItemLeft" align="right" valign="top">std::array&lt; int, 6 &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classRegularGridDecomposition.html#a9b6d7afe1cf9bbb2f620f5d8959022f8">getExtentOfSubdomain</a> (int subdomainIndex) const</td></tr>
-<tr class="memdesc:a9b6d7afe1cf9bbb2f620f5d8959022f8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates and returns the extent of the subdomain with inde subdomainIndex.  <br /></td></tr>
+<tr class="memdesc:a9b6d7afe1cf9bbb2f620f5d8959022f8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates and returns the extent of the subdomain with index subdomainIndex.  <br /></td></tr>
 <tr class="separator:a9b6d7afe1cf9bbb2f620f5d8959022f8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a435c2e43d49ae892c2e9d40d1c8e9b7f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classRegularGridDecomposition.html#a435c2e43d49ae892c2e9d40d1c8e9b7f">exchangeHaloParticles</a> (<a class="el" href="classDomainDecomposition.html#a0f51a8395dafd64cd81208157cb4321f">AutoPasType</a> &amp;autoPasContainer)</td></tr>
 <tr class="memdesc:a435c2e43d49ae892c2e9d40d1c8e9b7f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Exchanges halo particles with all neighbors of the provided AutoPasContainer.  <br /></td></tr>
@@ -253,7 +253,7 @@ using&#160;</td><td class="memItemRight" valign="bottom"><b>AutoPasType</b> = au
 <p>Constructor. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">configuration</td><td>The configuration for definig the decomposition properties </td></tr>
+    <tr><td class="paramname">configuration</td><td>The configuration for defining the decomposition properties </td></tr>
   </table>
   </dd>
 </dl>
@@ -446,7 +446,7 @@ using&#160;</td><td class="memItemRight" valign="bottom"><b>AutoPasType</b> = au
       </table>
 </div><div class="memdoc">
 
-<p>Calculates and returns the extent of the subdomain with inde subdomainIndex. </p>
+<p>Calculates and returns the extent of the subdomain with index subdomainIndex. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">subdomainIndex</td><td>The index of the subdomain for which to calculate the extent. </td></tr>
@@ -600,8 +600,8 @@ using&#160;</td><td class="memItemRight" valign="bottom"><b>AutoPasType</b> = au
 </table>
 </div><div class="memdoc">
 
-<p>Returns the numnber of subdomains (=ranks) in the decomposition. </p>
-<dl class="section return"><dt>Returns</dt><dd>numner of subdomains in the decomposition. </dd></dl>
+<p>Returns the number of subdomains (=ranks) in the decomposition. </p>
+<dl class="section return"><dt>Returns</dt><dd>number of subdomains in the decomposition. </dd></dl>
 
 </div>
 </div>
@@ -669,7 +669,7 @@ using&#160;</td><td class="memItemRight" valign="bottom"><b>AutoPasType</b> = au
 </div><div class="memdoc">
 
 <p>Reflects particles within a reflective skin along the inside of a boundary. </p>
-<p>Particle reflection occurs by interacting the particle with particle mirrored onto the other side of the boundary. Iteraction occurs using the AoS variant of the chosen functor. Particle reflection only occurs if the particle would experience a repulsive effect (i.e. is within the 6th root of sigma from the border).</p>
+<p>Particle reflection occurs by interacting the particle with particle mirrored onto the other side of the boundary. Interaction occurs using the AoS variant of the chosen functor. Particle reflection only occurs if the particle would experience a repulsive effect (i.e. is within the 6th root of sigma from the border).</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">autoPasContainer</td><td>The container, where the migrating particles originate from. </td></tr>
@@ -705,7 +705,7 @@ using&#160;</td><td class="memItemRight" valign="bottom"><b>AutoPasType</b> = au
 </div><div class="memdoc">
 
 <p>Used to update the domain to the current topology. </p>
-<p>Handles the diffuse load balancing by resizing the domains according to their work done. Currently the metric used as work is the timings created by the simulation timer. Although they are of type 'long' the update function use type 'double' because the work will be implicitly converted to 'double' during load balancing anyway. </p><dl class="params"><dt>Parameters</dt><dd>
+<p>Handles the diffuse load balancing by resizing the domains according to their work done. Currently, the metric used as work is the timings created by the simulation timer. Although they are of type 'long' the update function use type 'double' because the work will be implicitly converted to 'double' during load balancing anyway. </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">work</td><td>The work performed in the AutoPas container. </td></tr>
   </table>
